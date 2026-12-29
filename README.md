@@ -10,7 +10,7 @@ The game had unique features for the time, such as:
 * Talking trees
 * Collectable totems that give the owning guild a bonus
 
-Even after almost 20 years, there are still players interested in playing and modifying the game, which is humbling.  And so we have decided to release this code into the public domain so they could add new features and fix bugs.
+Even after almost 20 years, there are still players interested in playing and modifying the game, which is humbling. And so, we have released the source code under the terms in [LICENSE](LICENSE), so players can add new features and fix bugs. The Blade Mistress name and logo are not covered by that license.
 
 # Buliding
 Building requires Visual Studio 2017 and has only been tested on Windows 10 64bit.  The following components need to be installed:
@@ -40,3 +40,7 @@ square to square, instead of just going anywhere you want.
 
 check out our web page at http://www.blademistress.com for
 the latest info, and a link to our forums.
+
+# License
+
+Blade Mistress is licensed under the GNU GPL v3; see [LICENSE](LICENSE). The name and logo are not covered by the license.
